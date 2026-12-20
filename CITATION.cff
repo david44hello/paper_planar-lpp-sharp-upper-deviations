@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you cite this manuscript, please use the metadata below."
+title: "Exact 4/3 Upper-Tail Law and Fractal Peak Directions Proven in Planar Last-Passage Percolation"
+type: article
+authors:
+  - family-names: "Goel"
+    given-names: "Dave"
+    orcid: "https://orcid.org/0009-0008-7568-1943"
+version: "v1"
+date-released: "2026-12-20"
+doi: "10.5281/zenodo.25450420"
+repository-code: "https://github.com/david44hello/paper_planar-lpp-sharp-upper-deviations"
